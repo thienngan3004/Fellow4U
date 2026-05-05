@@ -182,7 +182,7 @@ class _TopJourneysSection extends StatelessWidget {
               scrollDirection: Axis.horizontal,
               children: [
                 _buildJourneyCard(
-                  'Da Nang - Ba Na - Hoi An',
+                  'Da Nang - Ba Na',
                   '\$400.00',
                   'https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&q=80&w=400',
                 ),
@@ -420,7 +420,7 @@ class _TopExperiencesSection extends StatelessWidget {
                 _buildExpCard(
                   '1 day at Bana Hill',
                   'Linh Hana',
-                  'https://images.unsplash.com/photo-1583417311718-ee2f659cb51e?auto=format&fit=crop&q=80&w=300',
+                  'https://media.istockphoto.com/id/1944535208/fr/photo/le-plus-beau-point-de-vue-du-pont-dor-%C3%A0-da-nang-ville-de-banahill-au-vietnam.webp?a=1&b=1&s=612x612&w=0&k=20&c=_8qmvOZeROW3TfqqnZCjR4Qb15YFQpRm8J9kfQb45sA=',
                   'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=100',
                 ),
               ],
@@ -661,7 +661,7 @@ class _TravelNewsSection extends StatelessWidget {
           _buildNewsCard(
             'New Destination in Danang City',
             'Feb 5, 2026',
-            'https://images.unsplash.com/photo-1542314831-c6a4d14b83cc?auto=format&fit=crop&q=80&w=600',
+            'https://images.unsplash.com/photo-1639458131380-4d71538ef1df?q=80&w=1003&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
           ),
           const SizedBox(height: 15),
           _buildNewsCard(

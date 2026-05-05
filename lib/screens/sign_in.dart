@@ -17,7 +17,7 @@ class _SignInScreenState extends State<SignInScreen> {
   final TextEditingController _passwordController = TextEditingController();
 
   void _handleLogin() {
-    if (_emailController.text == 'test@gmail.com' &&
+    if (_emailController.text == 'yoojin@gmail.com' &&
         _passwordController.text == '123456') {
       // Chuyển thẳng vào MainScreen (trang có thanh menu bên dưới)
       Navigator.pushReplacement(
@@ -27,7 +27,7 @@ class _SignInScreenState extends State<SignInScreen> {
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
-          content: Text('Sai tài khoản! Thử: test@gmail.com / 123456'),
+          content: Text('Sai tài khoản!'),
           backgroundColor: Colors.redAccent,
         ),
       );

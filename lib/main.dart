@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:fellow4u/constants/colors.dart';
 import 'screens/sign_in.dart';
 
 void main() {

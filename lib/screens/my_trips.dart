@@ -224,7 +224,7 @@ class _MyTripsScreenState extends State<MyTripsScreen> {
             guideName: 'Waiting for offers',
             location: 'Ho Chi Minh, Vietnam',
             imgUrl:
-                'https://images.unsplash.com/photo-1542314831-c6a4d14b83cc?auto=format&fit=crop&q=80&w=600',
+                'https://images.unsplash.com/photo-1558514542-ec1508abe6f5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
             badge: _buildBadge('Bidding', color: Colors.orange),
             avatars: [
               'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=100',
@@ -264,7 +264,7 @@ class _MyTripsScreenState extends State<MyTripsScreen> {
             guideName: 'Emmy',
             location: 'Hanoi, Vietnam',
             imgUrl:
-                'https://images.unsplash.com/photo-1542314831-c6a4d14b83cc?auto=format&fit=crop&q=80&w=600',
+                'https://images.unsplash.com/photo-1673322638343-697271438843?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dGVtcGxlJTIwb2YlMjBsaXRlcmF0dXJlfGVufDB8fDB8fHww',
             avatars: [
               'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=100',
             ],

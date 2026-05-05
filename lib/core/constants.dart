@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:fellow4u/constants.dart';
+// import 'package:fellow4u/constants/colors.dart';
 
 const Color primaryColor = Color(
   0xFF00D1A0,
